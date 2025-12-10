@@ -54,28 +54,8 @@ class ServicioController extends Controller
         'motivo'=>'string|max:250',
         'observaciones' =>'string|max:255',
         'acreditado'=>'string|max:5',
-       ],[
-
-       'no_de_control'=>'El número de control es obligatorio',
-        'dependencia'=> 'El nombre de la dependencia es obligatorio',
-        'titular' => 'El nombre del titular es obligatorio',
-        'puesto' =>'El número de puesto es obligatorio',
-        'programa'=> 'El programa es obligatorio',
-        'modalidad' => 'La modalidad es obligatoria',
-        'fecha_inicio' => 'La fecha inicio es obligatoria',
-        'fecha_termino' => 'La fecha termino es obligatoria',
-        'actividades' => 'Las actividades son obligatorias',
-        'tipo_programa' => 'El tipo de programa es obligatorio',
-        'domicilio_dependencia' => 'El domicilio de la dependencia es obligatoria',
-        'responsable'=> 'El nombre responsable es obligatorio',
-        'ciudad' => 'La ciudad es obligatoria',
-        'estado'=> 'El estado es obligatorio',
-        'folio' => 'El folio es obligatorio',
-        'aceptado'=> 'Aceptado es obligatorio',
-        'motivo'=> 'El motivo es obligatorio',
-        'observaciones' => 'Las observaciones son obligatorias',
-        'acreditado'=> 'El acreditado es obligatorio',
-     ]);
+       ],
+    );
      try {
         // Crear el nueva servicio
         Servicio::create($ValidatedData);
